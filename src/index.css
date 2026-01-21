@@ -2,27 +2,19 @@
 @tailwind components;
 @tailwind utilities;
 
-/* ========= Global UI polish ========= */
-html,
+:root {
+  --background: 210 20% 98%;
+  --foreground: 222.2 47.4% 11.2%;
+
+  --border: 214.3 31.8% 88%;
+
+  --primary: 239 84% 60%;
+  --primary-foreground: 0 0% 100%;
+
+  --secondary: 210 40% 96%;
+  --muted: 210 40% 96%;
+}
+
 body {
-  --primary: 221.2 83.2% 53.3%;
---primary-foreground: 210 40% 98%;
-
---ring: 221.2 83.2% 53.3%;
-
-  height: 100%;
-}
-button {
-  outline: none;
-}
-
-body {
-  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto,
-    Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
-}
-
-/* Smooth fonts */
-* {
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+  @apply bg-background text-foreground;
 }
